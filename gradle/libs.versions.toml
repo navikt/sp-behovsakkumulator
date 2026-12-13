@@ -1,11 +1,11 @@
 [versions]
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 rapidsAndRivers = "2026111908531795074794"
 
 [libraries]
 rapidsAndRivers = { module = "com.github.navikt:rapids-and-rivers", version.ref = "rapidsAndRivers" }
 valkey = "io.valkey:valkey-java:5.5.0"
-logging = "no.nav.sykepenger.libs:logging:20261201.1521"
+sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261213.1335"
 
 rapidsAndRiversTest = { module = "com.github.navikt.rapids-and-rivers:rapids-and-rivers-test", version.ref = "rapidsAndRivers" }
 
@@ -13,4 +13,4 @@ testcontainers = "org.testcontainers:testcontainers:2.0.5"
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

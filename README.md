@@ -1,8 +1,10 @@
 # behovsakkumulator
 
-![Bygg og deploy](https://github.com/navikt/helse-behovsakkumulator/workflows/Bygg%20og%20deploy/badge.svg)
+![Bygg og deploy](https://github.com/navikt/sp-behovsakkumulator/actions/workflows/main.yml/badge.svg)
 
 Setter sammen svarene på et behov til ett komplett svar.
+
+Imaget heter `sp-behovsakkumulator` som repoet, men Nais-applikasjonen heter av historiske grunner `behovsakkumulator` og ikke `sp-behovsakkumulator`.
 
 ## Hva appen gjør
 

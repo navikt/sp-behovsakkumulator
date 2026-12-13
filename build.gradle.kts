@@ -9,7 +9,7 @@ sykepengerDeployable {
 dependencies {
     implementation(libs.rapidsAndRivers)
     implementation(libs.valkey)
-    implementation(libs.logging)
+    implementation(libs.sp.libs.logging)
 
     testImplementation(libs.rapidsAndRiversTest)
     testImplementation(libs.testcontainers)
