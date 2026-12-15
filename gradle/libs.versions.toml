@@ -1,6 +1,6 @@
 [versions]
 sykepengerGradlePlugins = "20261214.0829"
-rapidsAndRivers = "2026111908531795074794"
+rapidsAndRivers = "2026120808331796715208"
 
 [libraries]
 rapidsAndRivers = { module = "com.github.navikt:rapids-and-rivers", version.ref = "rapidsAndRivers" }
