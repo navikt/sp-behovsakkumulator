@@ -5,7 +5,7 @@ rapidsAndRivers = "2026120808331796715208"
 [libraries]
 rapidsAndRivers = { module = "com.github.navikt:rapids-and-rivers", version.ref = "rapidsAndRivers" }
 valkey = "io.valkey:valkey-java:5.5.0"
-sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261213.1335"
+sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261223.1418"
 
 rapidsAndRiversTest = { module = "com.github.navikt.rapids-and-rivers:rapids-and-rivers-test", version.ref = "rapidsAndRivers" }
 
